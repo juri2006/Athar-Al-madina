@@ -1,1 +1,22 @@
-<img width="1042" height="2268" alt="image" src="https://github.com/user-attachments/assets/1ec94f00-0a3d-490a-84d9-a49cb4975581" />
+# أثر المدينة
+
+## وصف المشروع
+
+منصة تساعد المستخدم على استكشاف المعالم السياحية والتخطيط للرحلات.
+
+## متطلبات التشغيل
+
+- XAMPP
+- PHP
+- MySQL
+
+## طريقة التشغيل
+
+1. تحميل المشروع.
+2. تشغيل Apache و MySQL.
+3. استيراد ملف city.sql.
+4. فتح المشروع من المتصفح.
+
+## رابط المشروع
+
+[https://github.com/juri2006/Athar-Al-madina](https://github.com/juri2006/Athar-Al-madina)
