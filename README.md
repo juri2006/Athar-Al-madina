@@ -1,2 +1,15 @@
-# Athar-Al-madina
-![عدد الزيارات](https://athar-al-madina-5i28.onrender.com/visits.php)
+أثر المدينة
+وصف المشروع
+منصة تساعد المستخدم على استكشاف المعالم السياحية والتخطيط للرحلات.
+
+متطلبات التشغيل
+XAMPP
+PHP
+MySQL
+طريقة التشغيل
+تحميل المشروع.
+تشغيل Apache و MySQL.
+استيراد ملف city.sql.
+فتح المشروع من المتصفح.
+رابط المشروع
+https://github.com/juri2006/Athar-Al-madina
